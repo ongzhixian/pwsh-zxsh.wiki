@@ -1,0 +1,22 @@
+# Release notes
+
+## Version 0.0.1
+
+Initial version of zxsh module.
+Defines 2 functions and 1 alias.
+
+### Functions
+
+1.  Set-Title
+
+    Sets title to console Window.
+
+2.  Prompt
+
+    Sets prompt
+
+### Alias
+
+1.  Title
+
+    Alias for Set-Title

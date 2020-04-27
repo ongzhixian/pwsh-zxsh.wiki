@@ -1,1 +1,3 @@
-Welcome to the pwsh-zxsh wiki!
+# zxsh
+
+My personalised "shell" built on PowerShell Core.
