@@ -1,5 +1,9 @@
 # Release notes
 
+## Version 0.0.2
+
+Fix a bug where empty parentheses appears when navigating a non-Git directory.
+
 ## Version 0.0.1
 
 Initial version of zxsh module.
