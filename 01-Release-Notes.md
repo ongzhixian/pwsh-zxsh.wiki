@@ -1,5 +1,11 @@
 # Release notes
 
+## Version 0.0.3
+
+Fix bug where checking out different branch does not change branch name in prompt.
+
+
+
 ## Version 0.0.2
 
 Fix a bug where empty parentheses appears when navigating a non-Git directory.
