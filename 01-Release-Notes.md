@@ -3,6 +3,8 @@
 ## Version 0.0.3
 
 Fix a bug where git branch affects the branch display on prompt.
+Fix bug where checking out different branch does not change branch name in prompt.
+
 
 
 ## Version 0.0.2
