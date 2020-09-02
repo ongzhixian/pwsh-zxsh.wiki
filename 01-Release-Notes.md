@@ -1,5 +1,10 @@
 # Release notes
 
+## Version 0.0.3
+
+Fix a bug where git branch affects the branch display on prompt.
+
+
 ## Version 0.0.2
 
 Fix a bug where empty parentheses appears when navigating a non-Git directory.
