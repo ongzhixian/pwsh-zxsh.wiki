@@ -1,5 +1,9 @@
 # Release notes
 
+## Version 0.0.4
+
+Added Get-EmptyFolders function.
+
 ## Version 0.0.3
 
 Fix a bug where git branch affects the branch display on prompt.
