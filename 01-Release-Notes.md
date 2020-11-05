@@ -1,5 +1,9 @@
 # Release notes
 
+## Version 0.0.5
+
+Added Reset-Color function.
+
 ## Version 0.0.4
 
 Added Get-EmptyFolders function.
