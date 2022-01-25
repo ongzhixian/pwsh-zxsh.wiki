@@ -1,5 +1,9 @@
 # Release notes
 
+## Version 0.0.6
+
+Added Get-MultiInput function.
+
 ## Version 0.0.5
 
 Added Reset-Color function.
@@ -12,8 +16,6 @@ Added Get-EmptyFolders function.
 
 Fix a bug where git branch affects the branch display on prompt.
 Fix bug where checking out different branch does not change branch name in prompt.
-
-
 
 ## Version 0.0.2
 
